@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Link the app back to the Selimoglu studio and keep one support link, in the footer.
+
 ## Reliability fixes — 2026-11-13
 
 - Reject overflow numbers and excessive JSON nesting before scoring or exporting responses.
